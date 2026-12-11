@@ -62,7 +62,7 @@ app over time. Each layer can evolve independently, minimizing the risk of intro
    <p>
      <img width="1080" height="2340" alt="AdobeExpressPhotos_c84cfeffd02d41429c12b4388a47fdfb_CopyEdited" src="https://github.com/user-attachments/assets/1fcd615f-dd4e-4106-aeb0-1dad65af8b08" />
 
-     <img width="1080" height="2340" alt="AdobeExpressPhotos_84798ab0b5464849871a058607240699_CopyEdited" src="https://github.com/user-attachments/assets/15e56c22-cb23-4097-b647-605ecd11112e" />
+   <img width="1080" height="2340" alt="AdobeExpressPhotos_3d8b104c54d8467c9431807fea7c7bbf_CopyEdited" src="https://github.com/user-attachments/assets/857ef480-712f-4491-8721-4baee1b24d47" />
 
    </p>
 </p>
